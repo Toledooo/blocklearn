@@ -288,7 +288,7 @@ async function run(width, height, reduce = true) {
 }
 
 try {
-  for (const [w, h, reduce] of [[1280, 720], [1366, 768], [1920, 1080, false], [375, 800]]) await run(w, h, reduce)
+  for (const [w, h, reduce] of [[1280, 720], [1366, 768], [1920, 1080, false], [375, 800], [360, 640], [360, 800], [2560, 1080]]) await run(w, h, reduce)
   console.log('Todas as verificações passaram')
 } catch (e) {
   console.error('FALHOU:', e.stack.split('\n').slice(0, 4).join('\n'))
